@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex,nofollow">
+  <title>彭照文 · Portfolio</title>
+  <link rel="icon" href="media/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="light.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <button class="menu" aria-expanded="false" aria-controls="navlinks" aria-label="菜单"><span></span></button>
+    <nav id="navlinks" aria-label="主导航"><a href="#about-me">About Me</a><a href="#process">Projects</a></nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <canvas id="light" aria-hidden="true"></canvas>
+      <h1 id="title">Portfolio</h1>
+      <p>👋Hi! Nice to meet you :) &nbsp;And thanks for watching!</p>
+      <a class="project-link" href="#process">See Projects</a>
+      <a class="hint" href="#gallery" aria-label="向下浏览作品">
+        Scroll down <i></i><span class="mouse"></span><i></i> to see projects
+      </a>
+    </section>
+    <section id="gallery" aria-label="精选作品">
+      <div class="mosaic"></div>
+    </section>
+    <section id="about-me" class="section" aria-labelledby="name">
+      <div class="shell about">
+        <div>
+          <h2 id="name">彭照文</h2>
+          <p class="bio">专注海外效果创意，曾负责 AI Catch、VivaVideo 的 AI 玩法策划，挖掘全球跑量玩法。习惯从订单、点击率、生成转化率等数据复盘素材表现，追踪热点与竞品创意、提炼起量规律；联动投放、优化师、KOL 及产品算法推动落地。带团队把控成品质量，沉淀创意方法论与制作 SOP，并共建 AI 内容生产工作流和效果反推 Agent，提升创意效果与协作效率。</p>
+          <ul class="skills" aria-label="专业领域"><li>Motion</li><li>AIGC</li><li>AI Agent</li><li>C4D</li><li>Comfy UI</li></ul>
+          <ul class="career" aria-label="工作经历">
+            <li><span>海外素材创意经理</span><span>小影创新科技有限公司</span><span>2025.08-至今</span></li>
+            <li><span>渲染主管</span><span>中艺实业有限公司</span><span>2024.03-25.05</span></li>
+            <li><span>3D设计师</span><span>道富（外派）</span><span>2021.09-2024.02</span></li>
+          </ul>
+        </div>
+        <img class="profile" src="media/profile.jpg" alt="彭照文" width="800" height="750" loading="lazy">
+      </div>
+    </section>
+    <section id="process" class="section" aria-labelledby="works">
+      <div class="shell work">
+        <h2 id="works">AI 作品</h2>
+        <h3>产品与团队成果</h3>
+        <div class="stats">
+          <div><strong>$80,000+</strong>产品单日营收峰值</div>
+          <div><strong>No. 1</strong>巴西 App Store 摄影榜</div>
+        </div>
+        <h3 id="portraits">01&nbsp; 写真玩法</h3>
+        <div class="rule"></div>
+        <div class="carousel" data-set="portrait" aria-labelledby="portraits"></div>
+        <h3 id="videos">02&nbsp; 视频玩法</h3>
+        <div class="carousel" data-set="video" aria-labelledby="videos"></div>
+        <h3 id="ads">03&nbsp; 广告素材</h3>
+        <div class="carousel" data-set="ad" aria-labelledby="ads"></div>
+        <h3 id="brand">04&nbsp; 品牌宣传视频</h3>
+        <div class="films" aria-labelledby="brand">
+          <figure>
+            <video playsinline controls preload="none" poster="media/brand-01.jpg" src="media/brand-01.mp4" aria-label="小影科技品牌宣传片"></video>
+            <figcaption>小影科技品牌宣传片 <time datetime="PT1M18S">01:18</time></figcaption>
+          </figure>
+          <figure>
+            <video playsinline controls preload="none" poster="media/brand-02.jpg" src="media/brand-02.mp4" aria-label="Seedance 2.5 预热片"></video>
+            <figcaption>Seedance 2.5 预热片 <time datetime="PT14S">00:14</time></figcaption>
+          </figure>
+        </div>
+        <h3 id="smb">05&nbsp; SMB 案例</h3>
+        <div class="carousel" data-set="smb" aria-labelledby="smb"></div>
+        <h2 id="tvc">一线品牌TVC作品</h2>
+        <video class="tvc" playsinline controls preload="none" poster="media/tvc-01.jpg" src="media/tvc-01.mp4" aria-label="联想乐享品牌片"></video>
+        <video class="tvc" playsinline controls preload="none" poster="media/tvc-02.jpg" src="media/tvc-02.mp4" aria-label="一线品牌 TVC 02"></video>
+        <video class="tvc" playsinline controls preload="none" poster="media/tvc-03.jpg" src="media/tvc-03.mp4" aria-label="一线品牌 TVC 03"></video>
+        <video class="tvc" playsinline controls preload="none" poster="media/tvc-04.jpg" src="media/tvc-04.mp4" aria-label="一线品牌 TVC 04"></video>
+      </div>
+    </section>
+  </main>
+  <dialog id="viewer" aria-label="视频播放器">
+    <button class="close" aria-label="关闭播放器" autofocus>×</button>
+    <button class="previous" aria-label="上一个作品"></button>
+    <video playsinline controls loop></video>
+    <button class="next" aria-label="下一个作品"></button>
+    <span class="count" aria-live="polite"></span>
+  </dialog>
+</body>
+</html>
